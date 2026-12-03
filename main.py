@@ -1,7 +1,7 @@
 import os
 
 ENTRY = "WARNING: Contains one (1) human. May malfunction if unplugged from Wi-Fi, requires food every 4 hours, and will blame the weather for everything."
-MAX_CHARS = 180  # the gate accepts 1..180 characters
+MAX_CHARS = 180  # gate: entry must be 1..180 characters
 
 
 def entry_text():
